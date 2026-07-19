@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft, BadgeDollarSign } from 'lucide-react';
 import { TournamentShell } from '../components/TournamentShell';
@@ -27,15 +26,13 @@ export default async function SponsorsPage() {
           <BadgeDollarSign size={16} className="text-[#fecc02]" />
           <h2 className="text-base font-semibold text-[#fbf4f0]">Sponzori</h2>
         </div>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-4">
           {sponsors.map((sponsor: any) => (
-            <div key={sponsor.ID_Sponzora} className="rounded-[20px] border border-[#fbf4f0]/15 bg-[#3a3285]/70 p-3">
-              {sponsor.Slika ? (
-                <div className="relative mb-2 h-20 w-full overflow-hidden rounded-xl bg-[#2e266b]/80">
-                  <Image src={sponsor.Slika} alt={sponsor.Naziv} fill className="object-contain p-2" />
-                </div>
-              ) : null}
-              <p className="text-center text-sm font-semibold text-[#fbf4f0]">{sponsor.Naziv}</p>
+            <div key={sponsor.ID_Sponzora} className="rounded-[20px] border border-[#fbf4f0]/15 bg-[#3a3285]/70 p-4 text-center">
+              <div className="mb-3 flex h-24 items-center justify-center rounded-[18px] border border-dashed border-[#fbf4f0]/20 bg-[#2e266b]/80 text-xs uppercase tracking-[0.2em] text-[#fbf4f0]/60">
+                Placeholder
+              </div>
+              <p className="text-sm font-semibold text-[#fbf4f0]">{sponsor.Naziv}</p>
             </div>
           ))}
         </div>
